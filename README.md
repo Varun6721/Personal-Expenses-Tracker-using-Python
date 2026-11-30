@@ -81,16 +81,6 @@ Supports three payment methods:
 - Data aggregation
 - Sorting and filtering
 
-## 📂 Project Structure
-
-```text
-Personal_Expense_Tracker/
-│
-├── expense_tracker.py
-├── expenses.csv
-├── README.md
-└── .gitignore
-```
 
 ## 📊 CSV Data Structure
 
