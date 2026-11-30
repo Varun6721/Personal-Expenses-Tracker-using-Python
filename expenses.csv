@@ -1,0 +1,6 @@
+ID,Date,Type,Category,Description,Amount,Payment Mode
+1,2026-11-30,Expense,Food,Lunch,250.0,Cash
+2,2026-11-30,Income,Salary,Nov Month Salary,30000.0,Online
+3,2026-11-30,Expense,Transport,Train Ticket,250.0,Cash
+4,2026-11-30,Expense,Shopping,stationary,280.0,Cash
+5,2026-11-30,Expense,Shopping,Cloths,799.0,Card
