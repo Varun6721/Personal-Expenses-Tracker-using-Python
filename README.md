@@ -114,19 +114,19 @@ The application stores financial transactions in a CSV file.
 ### Step 1: Clone the repository
 
 ```bash
-git clone https://github.com/Varun6721/Personal-Expense-Tracker.git
+git clone https://github.com/Varun6721/Personal-Expense-Tracker-using-Python.git
 ```
 
 ### Step 2: Navigate to the project directory
 
 ```bash
-cd Personal-Expense-Tracker
+cd Personal-Expense-Tracker-using-Python
 ```
 
 ### Step 3: Run the application
 
 ```bash
-python expense_tracker.py
+Personal expenses Tracking Machine.ipynb
 ```
 
 The application will automatically initialise the CSV file if it does not exist.
